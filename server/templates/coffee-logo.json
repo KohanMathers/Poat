@@ -1,0 +1,74 @@
+{
+ "title": "Coffee shop logo",
+ "category": "Marketing",
+ "width": 500,
+ "height": 500,
+ "doc": {
+  "version": 1,
+  "pages": [
+   {
+    "title": "",
+    "background": "#ffffff",
+    "elements": [
+     {
+      "type": "shape",
+      "shape": "ellipse",
+      "x": 50,
+      "y": 50,
+      "width": 400,
+      "height": 400,
+      "fill": "#2b4c3f"
+     },
+     {
+      "type": "shape",
+      "shape": "ellipse",
+      "x": 76,
+      "y": 76,
+      "width": 348,
+      "height": 348,
+      "fill": "transparent",
+      "stroke": "#f3e9dc",
+      "strokeWidth": 3
+     },
+     {
+      "type": "text",
+      "text": "NORTH",
+      "x": 50,
+      "y": 168,
+      "width": 400,
+      "fontSize": 66,
+      "fontFamily": "Archivo Black",
+      "fill": "#f3e9dc",
+      "align": "center",
+      "letterSpacing": 6
+     },
+     {
+      "type": "text",
+      "text": "COFFEE CO.",
+      "x": 50,
+      "y": 252,
+      "width": 400,
+      "fontSize": 24,
+      "fontFamily": "Inter",
+      "fill": "#9be15d",
+      "bold": true,
+      "letterSpacing": 8,
+      "align": "center"
+     },
+     {
+      "type": "text",
+      "text": "est. 2019",
+      "x": 50,
+      "y": 300,
+      "width": 400,
+      "fontSize": 22,
+      "fontFamily": "Fraunces",
+      "fill": "#f3e9dc",
+      "italic": true,
+      "align": "center"
+     }
+    ]
+   }
+  ]
+ }
+}

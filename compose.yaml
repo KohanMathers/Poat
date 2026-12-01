@@ -1,0 +1,14 @@
+services:
+  poat:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    environment:
+      ALLOW_SIGNUP: "true"
+      SECURE_COOKIES: "false"
+    volumes:
+      - poat-data:/data
+
+volumes:
+  poat-data:

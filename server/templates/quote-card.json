@@ -1,0 +1,61 @@
+{
+ "title": "Quote card",
+ "category": "Social media",
+ "width": 1080,
+ "height": 1080,
+ "doc": {
+  "version": 1,
+  "pages": [
+   {
+    "title": "",
+    "background": "#1d3557",
+    "elements": [
+     {
+      "type": "text",
+      "text": "\u201c",
+      "x": 88,
+      "y": 40,
+      "width": 300,
+      "fontSize": 360,
+      "fontFamily": "Playfair Display",
+      "fill": "#ffc53d",
+      "bold": true,
+      "lineHeight": 1
+     },
+     {
+      "type": "text",
+      "text": "Small steps, taken every day, add up to something you can\u2019t see yet.",
+      "x": 100,
+      "y": 360,
+      "width": 860,
+      "fontSize": 76,
+      "fontFamily": "Playfair Display",
+      "fill": "#ffffff",
+      "italic": true,
+      "lineHeight": 1.15
+     },
+     {
+      "type": "line",
+      "x": 104,
+      "y": 830,
+      "width": 120,
+      "stroke": "#ffc53d",
+      "strokeWidth": 6
+     },
+     {
+      "type": "text",
+      "text": "NOTES TO SELF",
+      "x": 100,
+      "y": 870,
+      "width": 600,
+      "fontSize": 28,
+      "fontFamily": "Inter",
+      "fill": "#ffc53d",
+      "bold": true,
+      "letterSpacing": 5
+     }
+    ]
+   }
+  ]
+ }
+}

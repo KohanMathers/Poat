@@ -1,0 +1,82 @@
+{
+ "title": "Weekend market",
+ "category": "Social media",
+ "width": 1080,
+ "height": 1350,
+ "doc": {
+  "version": 1,
+  "pages": [
+   {
+    "title": "",
+    "background": "#f3e9dc",
+    "elements": [
+     {
+      "type": "shape",
+      "shape": "ellipse",
+      "x": 560,
+      "y": 760,
+      "width": 720,
+      "height": 720,
+      "fill": "#f76b15"
+     },
+     {
+      "type": "shape",
+      "shape": "ellipse",
+      "x": -180,
+      "y": -200,
+      "width": 520,
+      "height": 520,
+      "fill": "#2b4c3f"
+     },
+     {
+      "type": "text",
+      "text": "SATURDAY  9AM \u2013 2PM",
+      "x": 90,
+      "y": 380,
+      "width": 700,
+      "fontSize": 30,
+      "fontFamily": "Inter",
+      "fill": "#2b4c3f",
+      "bold": true,
+      "letterSpacing": 6
+     },
+     {
+      "type": "text",
+      "text": "Weekend\nmarket",
+      "x": 84,
+      "y": 440,
+      "width": 900,
+      "fontSize": 168,
+      "fontFamily": "Fraunces",
+      "fill": "#2b4c3f",
+      "bold": true,
+      "lineHeight": 0.95
+     },
+     {
+      "type": "text",
+      "text": "Local produce, bread, flowers and coffee from forty stalls.",
+      "x": 90,
+      "y": 830,
+      "width": 520,
+      "fontSize": 38,
+      "fontFamily": "DM Sans",
+      "fill": "#2b4c3f",
+      "lineHeight": 1.35
+     },
+     {
+      "type": "text",
+      "text": "Riverside Square",
+      "x": 640,
+      "y": 1170,
+      "width": 360,
+      "fontSize": 38,
+      "fontFamily": "Inter",
+      "fill": "#f3e9dc",
+      "bold": true,
+      "align": "right"
+     }
+    ]
+   }
+  ]
+ }
+}

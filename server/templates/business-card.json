@@ -1,0 +1,85 @@
+{
+ "title": "Business card",
+ "category": "Print",
+ "width": 336,
+ "height": 192,
+ "doc": {
+  "version": 1,
+  "pages": [
+   {
+    "title": "Front",
+    "background": "#201b40",
+    "elements": [
+     {
+      "type": "shape",
+      "shape": "ellipse",
+      "x": 252,
+      "y": -48,
+      "width": 140,
+      "height": 140,
+      "fill": "#7c5cff"
+     },
+     {
+      "type": "text",
+      "text": "Ana Ruiz",
+      "x": 24,
+      "y": 66,
+      "width": 288,
+      "fontSize": 28,
+      "fontFamily": "Fraunces",
+      "fill": "#ffffff",
+      "bold": true
+     },
+     {
+      "type": "text",
+      "text": "Illustrator & muralist",
+      "x": 24,
+      "y": 104,
+      "width": 288,
+      "fontSize": 12,
+      "fontFamily": "DM Sans",
+      "fill": "#9be15d"
+     }
+    ]
+   },
+   {
+    "title": "Back",
+    "background": "#ffffff",
+    "elements": [
+     {
+      "type": "text",
+      "text": "ana@example.com\n+44 20 7946 0000\nanaruiz.example",
+      "x": 24,
+      "y": 56,
+      "width": 220,
+      "fontSize": 12,
+      "fontFamily": "DM Sans",
+      "fill": "#201b40",
+      "lineHeight": 1.6
+     },
+     {
+      "type": "text",
+      "text": "AR",
+      "x": 232,
+      "y": 52,
+      "width": 80,
+      "fontSize": 40,
+      "fontFamily": "Fraunces",
+      "fill": "#7c5cff",
+      "bold": true,
+      "align": "right"
+     },
+     {
+      "type": "shape",
+      "shape": "rect",
+      "x": 0,
+      "y": 176,
+      "width": 336,
+      "height": 16,
+      "fill": "#9be15d"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "title": "Summer sale",
+ "category": "Social media",
+ "width": 1080,
+ "height": 1920,
+ "doc": {
+  "version": 1,
+  "pages": [
+   {
+    "title": "",
+    "background": "#ffd1dc",
+    "elements": [
+     {
+      "type": "shape",
+      "shape": "ellipse",
+      "x": -300,
+      "y": 1380,
+      "width": 900,
+      "height": 900,
+      "fill": "#e9468f"
+     },
+     {
+      "type": "text",
+      "text": "SUMMER SALE",
+      "x": 90,
+      "y": 240,
+      "width": 900,
+      "fontSize": 56,
+      "fontFamily": "Inter",
+      "fill": "#201b40",
+      "bold": true,
+      "letterSpacing": 16,
+      "align": "center"
+     },
+     {
+      "type": "shape",
+      "shape": "burst",
+      "x": 160,
+      "y": 500,
+      "width": 760,
+      "height": 760,
+      "fill": "#201b40"
+     },
+     {
+      "type": "text",
+      "text": "40%",
+      "x": 160,
+      "y": 700,
+      "width": 760,
+      "fontSize": 230,
+      "fontFamily": "Archivo Black",
+      "fill": "#ffd1dc",
+      "align": "center",
+      "lineHeight": 1
+     },
+     {
+      "type": "text",
+      "text": "OFF",
+      "x": 160,
+      "y": 940,
+      "width": 760,
+      "fontSize": 96,
+      "fontFamily": "Archivo Black",
+      "fill": "#9be15d",
+      "align": "center",
+      "letterSpacing": 10
+     },
+     {
+      "type": "text",
+      "text": "This weekend only. In store and online.",
+      "x": 140,
+      "y": 1330,
+      "width": 800,
+      "fontSize": 46,
+      "fontFamily": "DM Sans",
+      "fill": "#201b40",
+      "align": "center",
+      "lineHeight": 1.3
+     },
+     {
+      "type": "text",
+      "text": "shop.example.com",
+      "x": 520,
+      "y": 1760,
+      "width": 480,
+      "fontSize": 40,
+      "fontFamily": "Inter",
+      "fill": "#201b40",
+      "bold": true,
+      "align": "right"
+     }
+    ]
+   }
+  ]
+ }
+}

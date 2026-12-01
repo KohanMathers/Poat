@@ -1,0 +1,95 @@
+{
+ "title": "Birthday invitation",
+ "category": "Events",
+ "width": 559,
+ "height": 794,
+ "doc": {
+  "version": 1,
+  "pages": [
+   {
+    "title": "",
+    "background": "#f6efe6",
+    "elements": [
+     {
+      "type": "shape",
+      "shape": "arch",
+      "x": 80,
+      "y": 70,
+      "width": 399,
+      "height": 520,
+      "fill": "#c7ebe5"
+     },
+     {
+      "type": "text",
+      "text": "You\u2019re invited",
+      "x": 60,
+      "y": 150,
+      "width": 439,
+      "fontSize": 46,
+      "fontFamily": "Pacifico",
+      "fill": "#7a2e1f",
+      "align": "center"
+     },
+     {
+      "type": "text",
+      "text": "to Maya\u2019s\n30th birthday",
+      "x": 60,
+      "y": 262,
+      "width": 439,
+      "fontSize": 40,
+      "fontFamily": "Playfair Display",
+      "fill": "#1d3557",
+      "bold": true,
+      "align": "center",
+      "lineHeight": 1.15
+     },
+     {
+      "type": "shape",
+      "shape": "star",
+      "x": 250,
+      "y": 430,
+      "width": 60,
+      "height": 60,
+      "fill": "#f76b15"
+     },
+     {
+      "type": "text",
+      "text": "SATURDAY 14 JUNE \u00b7 7 PM",
+      "x": 40,
+      "y": 628,
+      "width": 479,
+      "fontSize": 16,
+      "fontFamily": "Inter",
+      "fill": "#1d3557",
+      "bold": true,
+      "letterSpacing": 3,
+      "align": "center"
+     },
+     {
+      "type": "text",
+      "text": "The Green Room, 12 Harbour Street",
+      "x": 40,
+      "y": 662,
+      "width": 479,
+      "fontSize": 17,
+      "fontFamily": "DM Sans",
+      "fill": "#1d3557",
+      "align": "center"
+     },
+     {
+      "type": "text",
+      "text": "RSVP by 1 June",
+      "x": 40,
+      "y": 716,
+      "width": 479,
+      "fontSize": 15,
+      "fontFamily": "DM Sans",
+      "fill": "#7a2e1f",
+      "italic": true,
+      "align": "center"
+     }
+    ]
+   }
+  ]
+ }
+}

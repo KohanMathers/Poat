@@ -1,0 +1,77 @@
+{
+ "title": "Cooking challenge",
+ "category": "Video",
+ "width": 1280,
+ "height": 720,
+ "doc": {
+  "version": 1,
+  "pages": [
+   {
+    "title": "",
+    "background": "#ffc53d",
+    "elements": [
+     {
+      "type": "shape",
+      "shape": "ellipse",
+      "x": 790,
+      "y": 90,
+      "width": 560,
+      "height": 560,
+      "fill": "#111111"
+     },
+     {
+      "type": "shape",
+      "shape": "burst",
+      "x": 870,
+      "y": 250,
+      "width": 320,
+      "height": 320,
+      "fill": "#ffffff"
+     },
+     {
+      "type": "text",
+      "text": "DAY 30",
+      "x": 870,
+      "y": 370,
+      "width": 320,
+      "fontSize": 76,
+      "fontFamily": "Anton",
+      "fill": "#e5484d",
+      "align": "center"
+     },
+     {
+      "type": "text",
+      "text": "I COOKED\nEVERY DAY\nFOR 30 DAYS",
+      "x": 60,
+      "y": 60,
+      "width": 760,
+      "fontSize": 124,
+      "fontFamily": "Anton",
+      "fill": "#111111",
+      "lineHeight": 0.95
+     },
+     {
+      "type": "shape",
+      "shape": "rect",
+      "x": 64,
+      "y": 450,
+      "width": 380,
+      "height": 16,
+      "fill": "#e5484d"
+     },
+     {
+      "type": "text",
+      "text": "here\u2019s what changed",
+      "x": 64,
+      "y": 500,
+      "width": 700,
+      "fontSize": 44,
+      "fontFamily": "Inter",
+      "fill": "#111111",
+      "bold": true
+     }
+    ]
+   }
+  ]
+ }
+}
