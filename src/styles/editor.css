@@ -1,5 +1,6 @@
 .editor {
   --canvas-left: 82px;
+  --canvas-right: 82px;
   position: relative;
   height: 100vh;
   overflow: hidden;
@@ -8,6 +9,7 @@
 
 .editor.has-drawer {
   --canvas-left: 436px;
+  --canvas-right: 0px;
 }
 
 .island,
@@ -621,9 +623,9 @@
   position: absolute;
   z-index: 30;
   bottom: 16px;
-  left: calc(var(--canvas-left) + (100vw - var(--canvas-left)) / 2);
+  left: calc(var(--canvas-left) + (100vw - var(--canvas-left) - var(--canvas-right)) / 2);
   transform: translateX(-50%);
-  max-width: calc(100vw - var(--canvas-left) - 24px);
+  max-width: calc(100vw - var(--canvas-left) - var(--canvas-right) - 24px);
   display: flex;
   align-items: center;
   gap: 4px;
@@ -1073,7 +1075,7 @@
   position: absolute;
   inset: 0;
   overflow: auto;
-  scrollbar-gutter: stable;
+  scrollbar-gutter: stable both-edges;
   background-color: var(--workspace);
   background-image: radial-gradient(var(--dot) 1.1px, transparent 1.3px);
   background-size: 22px 22px;
@@ -1087,13 +1089,13 @@
   flex-direction: column;
   align-items: center;
   gap: 36px;
-  padding: 84px 28px 112px calc(var(--canvas-left) + 12px);
-  transition: padding-left 0.16s ease-out;
+  padding: 84px calc(var(--canvas-right) + 12px) 112px calc(var(--canvas-left) + 12px);
+  transition: padding 0.16s ease-out;
 }
 
 .page-frame {
   display: grid;
-  grid-template-columns: 64px auto 44px;
+  grid-template-columns: 64px auto 64px;
   align-items: start;
 }
 
@@ -1187,7 +1189,8 @@
 .page-tools [data-tip]::after {
   top: 50%;
   bottom: auto;
-  left: calc(100% + 8px);
+  left: auto;
+  right: calc(100% + 8px);
   transform: translateY(-50%);
 }
 
@@ -1203,7 +1206,6 @@
   justify-content: center;
   gap: 8px;
   height: 46px;
-  margin-left: 20px;
   border-radius: 12px;
   border: 1.5px dashed var(--line-strong);
   font-weight: 600;

@@ -22,14 +22,16 @@ import { IconButton } from '../ui/IconButton';
 
 let workspaceEl: HTMLDivElement | null = null;
 
-const PAGE_SIDES = 64 + 44 + 8;
+const PAGE_SIDES = 12 + 64 + 64 + 12 + 8;
 
 export function fitZoom() {
   const { width, height } = useEditor.getState();
   const list = workspaceEl?.querySelector<HTMLElement>('.page-list');
   if (!workspaceEl || !list) return 0.5;
   const cs = getComputedStyle(list);
-  const w = workspaceEl.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight) - PAGE_SIDES;
+  const left = parseFloat(cs.getPropertyValue('--canvas-left'));
+  const right = parseFloat(cs.getPropertyValue('--canvas-right'));
+  const w = workspaceEl.clientWidth - left - right - PAGE_SIDES;
   const h = workspaceEl.clientHeight - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom) - 24;
   return Math.max(0.05, Math.min(w / width, h / height, 2));
 }
